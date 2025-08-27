@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 체험 프로그램 - 미래를 만나다</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">AI와 함께하는 <span class="gradient-text">창작의 여행</span></h1>
+                <p class="hero-description">인공지능과 함께 새로운 세상을 탐험하고, 무한한 가능성을 발견해보세요</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">체험자</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">AI 도구</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">무제한</span>
+                        <span class="stat-label">창작 가능</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-book-open"></i>
+                        <span>스토리텔링</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-palette"></i>
+                        <span>AI 아트</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-code"></i>
+                        <span>코딩</span>
+                    </div>
+                    <div class="floating-card card-4">
+                        <i class="fas fa-music"></i>
+                        <span>음악</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Experience Programs Section -->
+    <section id="experiences" class="experiences">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">AI 체험 프로그램</h2>
+                <p class="section-description">각 분야별 AI 도구와 함께 창작의 즐거움을 경험해보세요</p>
+            </div>
+
+            <div class="experience-grid">
+                <!-- AI 스토리텔링 -->
+                <div class="experience-card storytelling">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-feather-alt"></i>
+                        </div>
+                        <div class="card-badge">인기</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">AI 스토리텔링</h3>
+                        <p class="card-description">ChatGPT와 함께 흥미진진한 이야기를 만들어보세요</p>
+                        <div class="card-features">
+                            <span class="feature-tag">동화 창작</span>
+                            <span class="feature-tag">웹툰 시나리오</span>
+                            <span class="feature-tag">게임 스토리</span>
+                        </div>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>3,240명 체험</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.9/5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('storytelling')">
+                        <span>체험하기</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- AI 아트 갤러리 -->
+                <div class="experience-card art">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div class="card-badge new">신규</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">AI 아트 갤러리</h3>
+                        <p class="card-description">AI 이미지 생성 도구로 나만의 작품을 만들어보세요</p>
+                        <div class="card-features">
+                            <span class="feature-tag">캐릭터 디자인</span>
+                            <span class="feature-tag">미래 도시</span>
+                            <span class="feature-tag">판타지 세계</span>
+                        </div>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>2,890명 체험</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8/5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('art')">
+                        <span>체험하기</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- AI 코딩 챌린지 -->
+                <div class="experience-card coding">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="card-badge">추천</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">AI 코딩 챌린지</h3>
+                        <p class="card-description">GitHub Copilot과 함께 코딩의 세계를 탐험해보세요</p>
+                        <div class="card-features">
+                            <span class="feature-tag">간단한 게임</span>
+                            <span class="feature-tag">웹사이트</span>
+                            <span class="feature-tag">자동화 스크립트</span>
+                        </div>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>1,950명 체험</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.7/5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('coding')">
+                        <span>체험하기</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- AI 음악 작곡 -->
+                <div class="experience-card music">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">AI 음악 작곡</h3>
+                        <p class="card-description">AI 음악 도구로 나만의 멜로디를 만들어보세요</p>
+                        <div class="card-features">
+                            <span class="feature-tag">배경음악</span>
+                            <span class="feature-tag">효과음</span>
+                            <span class="feature-tag">테마송</span>
+                        </div>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>1,680명 체험</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.6/5.0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('music')">
+                        <span>체험하기</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">커뮤니티 작품</h2>
+                <p class="section-description">다른 사용자들이 AI와 함께 만든 놀라운 작품들을 만나보세요</p>
+            </div>
+
+            <div class="project-showcase">
+                <div class="project-item">
+                    <div class="project-image">
+                        <div class="project-placeholder storytelling-bg">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>마법의 숲 이야기</h4>
+                        <p>AI와 함께 만든 판타지 동화</p>
+                        <div class="project-author">
+                            <span>by 김창작</span>
+                            <div class="project-likes">
+                                <i class="fas fa-heart"></i>
+                                <span>124</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-image">
+                        <div class="project-placeholder art-bg">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>사이버펑크 도시</h4>
+                        <p>AI로 생성한 미래 도시 풍경</p>
+                        <div class="project-author">
+                            <span>by 박아티스트</span>
+                            <div class="project-likes">
+                                <i class="fas fa-heart"></i>
+                                <span>89</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-image">
+                        <div class="project-placeholder coding-bg">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>퍼즐 게임</h4>
+                        <p>AI 도움으로 만든 브라우저 게임</p>
+                        <div class="project-author">
+                            <span>by 이개발자</span>
+                            <div class="project-likes">
+                                <i class="fas fa-heart"></i>
+                                <span>156</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-image">
+                        <div class="project-placeholder music-bg">
+                            <i class="fas fa-music"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h4>여름날의 멜로디</h4>
+                        <p>AI와 협업한 감성적인 인스트루멘탈</p>
+                        <div class="project-author">
+                            <span>by 최뮤지션</span>
+                            <div class="project-likes">
+                                <i class="fas fa-heart"></i>
+                                <span>203</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="experienceModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI 체험 프로그램</h3>
+                    <p>인공지능과 함께하는 창작의 새로운 경험</p>
+                </div>
+                <div class="footer-section">
+                    <h4>체험 프로그램</h4>
+                    <ul>
+                        <li><a href="#" onclick="openExperience('storytelling')">스토리텔링</a></li>
+                        <li><a href="#" onclick="openExperience('art')">아트 갤러리</a></li>
+                        <li><a href="#" onclick="openExperience('coding')">코딩 챌린지</a></li>
+                        <li><a href="#" onclick="openExperience('music')">음악 작곡</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>문의하기</h4>
+                    <p>📧 contact@aiexperience.kr</p>
+                    <p>📞 02-1234-5678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Experience Program. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
