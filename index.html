@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 크리에이터 캠프 - 생성형 AI 체험 프로그램</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <h1>AI 크리에이터 캠프</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home" class="nav-link active">홈</a>
+                <a href="#experience" class="nav-link">체험존</a>
+                <a href="#projects" class="nav-link">프로젝트</a>
+                <a href="#career" class="nav-link">진로탐색</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>🚀 생성형 AI와 함께하는 창작 여행</h2>
+                <p>ChatGPT, Midjourney, GitHub Copilot과 함께 나만의 창작물을 만들어보세요!</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">1,000+</span>
+                        <span class="stat-label">참여 학생</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">창작 프로젝트</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">만족도</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="startExperience()">
+                    <i class="fas fa-play"></i>
+                    지금 체험하기
+                </button>
+            </div>
+            <div class="hero-image">
+                <div class="ai-animation">
+                    <i class="fas fa-brain"></i>
+                    <div class="pulse"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Zone -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>🎯 AI 도구 체험존</h2>
+            <p>다양한 AI 도구를 직접 체험하고 창작의 재미를 느껴보세요!</p>
+            
+            <div class="experience-grid">
+                <!-- AI Storytelling -->
+                <div class="experience-card" data-type="storytelling">
+                    <div class="card-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>AI 스토리텔링</h3>
+                    <p>ChatGPT와 함께 흥미진진한 이야기를 만들어보세요</p>
+                    <div class="card-features">
+                        <span class="feature">동화 창작</span>
+                        <span class="feature">웹툰 시나리오</span>
+                        <span class="feature">게임 스토리</span>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('storytelling')">
+                        체험하기
+                    </button>
+                </div>
+
+                <!-- AI Art -->
+                <div class="experience-card" data-type="art">
+                    <div class="card-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>AI 아트 갤러리</h3>
+                    <p>AI 이미지 생성 도구로 나만의 작품을 만들어보세요</p>
+                    <div class="card-features">
+                        <span class="feature">캐릭터 디자인</span>
+                        <span class="feature">미래 도시</span>
+                        <span class="feature">판타지 세계</span>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('art')">
+                        체험하기
+                    </button>
+                </div>
+
+                <!-- AI Coding -->
+                <div class="experience-card" data-type="coding">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>AI 코딩 챌린지</h3>
+                    <p>GitHub Copilot과 함께 코딩의 세계를 탐험해보세요</p>
+                    <div class="card-features">
+                        <span class="feature">간단한 게임</span>
+                        <span class="feature">웹사이트</span>
+                        <span class="feature">자동화 스크립트</span>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('coding')">
+                        체험하기
+                    </button>
+                </div>
+
+                <!-- AI Music -->
+                <div class="experience-card" data-type="music">
+                    <div class="card-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>AI 음악 작곡</h3>
+                    <p>AI 음악 도구로 나만의 멜로디를 만들어보세요</p>
+                    <div class="card-features">
+                        <span class="feature">배경음악</span>
+                        <span class="feature">효과음</span>
+                        <span class="feature">테마송</span>
+                    </div>
+                    <button class="experience-btn" onclick="openExperience('music')">
+                        체험하기
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>🏆 팀 프로젝트 갤러리</h2>
+            <p>다른 참가자들의 멋진 창작물을 확인해보세요!</p>
+            
+            <div class="project-tabs">
+                <button class="tab-btn active" data-category="all">전체</button>
+                <button class="tab-btn" data-category="storytelling">스토리</button>
+                <button class="tab-btn" data-category="art">아트</button>
+                <button class="tab-btn" data-category="coding">코딩</button>
+                <button class="tab-btn" data-category="music">음악</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+
+            <div class="team-creation">
+                <h3>팀 만들기</h3>
+                <p>친구들과 함께 프로젝트를 만들어보세요!</p>
+                <button class="create-team-btn" onclick="createTeam()">
+                    <i class="fas fa-users"></i>
+                    팀 생성하기
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" class="career">
+        <div class="container">
+            <h2>🎯 AI 시대 진로 탐색</h2>
+            <p>AI와 함께하는 미래 직업을 알아보세요!</p>
+            
+            <div class="career-grid">
+                <div class="career-card">
+                    <div class="career-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI 엔지니어</h3>
+                    <p>AI 시스템을 설계하고 개발하는 전문가</p>
+                    <div class="career-skills">
+                        <span>Python</span>
+                        <span>머신러닝</span>
+                        <span>딥러닝</span>
+                    </div>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>AI 아티스트</h3>
+                    <p>AI 도구를 활용한 창작 활동 전문가</p>
+                    <div class="career-skills">
+                        <span>디지털 아트</span>
+                        <span>창의성</span>
+                        <span>AI 도구</span>
+                    </div>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3>AI 콘텐츠 크리에이터</h3>
+                    <p>AI를 활용한 콘텐츠 기획 및 제작 전문가</p>
+                    <div class="career-skills">
+                        <span>스토리텔링</span>
+                        <span>마케팅</span>
+                        <span>기획력</span>
+                    </div>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>AI 윤리 전문가</h3>
+                    <p>AI의 윤리적 사용을 가이드하는 전문가</p>
+                    <div class="career-skills">
+                        <span>윤리학</span>
+                        <span>정책</span>
+                        <span>법률</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="career-quiz">
+                <h3>나에게 맞는 AI 직업 찾기</h3>
+                <button class="quiz-btn" onclick="startCareerQuiz()">
+                    <i class="fas fa-question-circle"></i>
+                    진로 탐색 퀴즈 시작
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethics Section -->
+    <section class="ethics">
+        <div class="container">
+            <h2>🤔 AI 윤리 & 리터러시</h2>
+            <div class="ethics-content">
+                <div class="ethics-card">
+                    <i class="fas fa-copyright"></i>
+                    <h3>저작권 존중</h3>
+                    <p>AI 생성 콘텐츠도 저작권을 고려해야 합니다</p>
+                </div>
+                <div class="ethics-card">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>개인정보 보호</h3>
+                    <p>AI에 개인정보를 입력할 때 주의하세요</p>
+                </div>
+                <div class="ethics-card">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>편향성 인식</h3>
+                    <p>AI의 결과물에 편향이 있을 수 있음을 인지하세요</p>
+                </div>
+                <div class="ethics-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>창의적 활용</h3>
+                    <p>AI는 도구일 뿐, 창의성은 여러분의 것입니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI 크리에이터 캠프</h3>
+                    <p>생성형 AI와 함께하는 창작 체험 프로그램</p>
+                </div>
+                <div class="footer-section">
+                    <h4>프로그램</h4>
+                    <ul>
+                        <li><a href="#experience">AI 도구 체험</a></li>
+                        <li><a href="#projects">팀 프로젝트</a></li>
+                        <li><a href="#career">진로 탐색</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>지원</h4>
+                    <ul>
+                        <li><a href="#help">도움말</a></li>
+                        <li><a href="#contact">문의하기</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI 크리에이터 캠프. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Experience Modal -->
+    <div id="experienceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">AI 체험</h3>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
