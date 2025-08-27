@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI 체험 프로그램 | 스토리텔링 · 아트 · 코딩 · 음악</title>
+    <meta name="description" content="ChatGPT와 함께 흥미진진한 이야기, AI 아트, 코딩 챌린지, 음악 작곡을 체험해보세요.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="site-title">멋지게 체험프로그램</h1>
+        <p class="site-subtitle">ChatGPT와 함께 흥미진진한 이야기를 만들어보세요</p>
+      </div>
+    </header>
+
+    <main>
+      <section id="프로젝트" class="프로젝트 container">
+        <div class="grid">
+          <article class="card">
+            <div class="card-badge">AI 스토리텔링</div>
+            <h2 class="card-title">상상력을 현실로, 이야기를 창조하세요</h2>
+            <p class="card-desc">동화 · 창작 · 웹툰 시나리오 · 게임 스토리</p>
+            <div class="card-tags">
+              <span>동화</span><span>모험</span><span>미스터리</span>
+            </div>
+            <button class="experience-btn" onclick="openExperience('스토리텔링')">체험하기</button>
+          </article>
+
+          <article class="card">
+            <div class="card-badge">AI 아트 갤러리</div>
+            <h2 class="card-title">나만의 스타일로 작품을 완성하세요</h2>
+            <p class="card-desc">캐릭터 디자인 · 미래 도시 · 판타지 세계</p>
+            <div class="card-tags">
+              <span>캐릭터</span><span>사이버펑크</span><span>판타지</span>
+            </div>
+            <button class="experience-btn" onclick="openExperience('art')">체험하기</button>
+          </article>
+
+          <article class="card">
+            <div class="card-badge">AI 코딩 챌린지</div>
+            <h2 class="card-title">코딩의 세계를 탐험해보세요</h2>
+            <p class="card-desc">간단한 게임 · 웹사이트 · 자동화 스크립트</p>
+            <div class="card-tags">
+              <span>알고리즘</span><span>테스트</span><span>문제해결</span>
+            </div>
+            <button class="experience-btn" onclick="openExperience('코딩')">체험하기</button>
+          </article>
+
+          <article class="card">
+            <div class="card-badge">AI 음악 작곡</div>
+            <h2 class="card-title">멜로디로 감정을 그려보세요</h2>
+            <p class="card-desc">배경음악 · 효과음 · 테마송</p>
+            <div class="card-tags">
+              <span>리듬</span><span>멜로디</span><span>화성</span>
+            </div>
+            <button class="experience-btn" onclick="openExperience('음악')">체험하기</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> AI Experience Lab</p>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="experienceModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" onclick="closeExperience()"></div>
+      <div class="modal-content" role="document">
+        <button class="modal-close" aria-label="닫기" onclick="closeExperience()">×</button>
+        <div id="modalBody" class="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
+
